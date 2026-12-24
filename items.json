@@ -1,0 +1,69 @@
+{
+  "site": "The Gear Verdict",
+  "site_url": "https://the-gear-verdict-12l1m3.freebuff.site/",
+  "affiliate_tag": "maxmoneysix-20",
+  "checked_date": "2026-12-24",
+  "method": "One item per live Gear Verdict affiliate guide. Product, ASIN and selling points come from the live guide page and its linked buying guide. No prices are quoted.",
+  "items": [
+    {
+      "id": "home-espresso-coffee",
+      "category": "Home Espresso & Coffee",
+      "guide_url": "https://the-gear-verdict-12l1m3.freebuff.site/home-espresso-coffee/",
+      "product": "Breville Barista Express",
+      "asin": "B00CH9QWOU",
+      "amazon_url": "https://www.amazon.com/dp/B00CH9QWOU/?tag=maxmoneysix-20",
+      "points": ["Sweet-spot pick: the machine and the grinder come in one box, so the next purchase is beans.", "The steam wand is yours to learn, with a small set of controls that reward attention.", "The guide says this is where the money stops helping for most people who want espresso at home, not a hobby."],
+      "x_points": ["grinder built in", "steam wand you learn"],
+      "hook": "Espresso at home without two appliances?",
+      "guide_note": "You give up the last word on grind quality that a dedicated grinder can give you, and you accept one appliance to repair instead of two."
+    },
+    {
+      "id": "home-security-smart-cameras",
+      "category": "Home Security & Smart Cameras",
+      "guide_url": "https://the-gear-verdict-12l1m3.freebuff.site/home-security-smart-cameras/",
+      "product": "Google Nest Indoor/Outdoor Cam (2nd gen)",
+      "asin": "B09HXKRZSZ",
+      "amazon_url": "https://www.amazon.com/dp/B09HXKRZSZ/?tag=maxmoneysix-20",
+      "points": ["The only product in this niche that passed The Gear Verdict checks so far.", "Top pick on recent YouTube creator evidence: most views in the last 90 days, then most videos."],
+      "x_points": ["only product in this niche that passed the checks", "top pick on recent creator evidence"],
+      "hook": "Shopping for a home security camera?",
+      "guide_note": "Only one product in this niche passed the checks so far, so the guide has no runner-up or budget pick yet."
+    },
+    {
+      "id": "portable-power-solar",
+      "category": "Portable Power & Solar",
+      "guide_url": "https://the-gear-verdict-12l1m3.freebuff.site/portable-power-solar/",
+      "product": "Ecoflow Delta 3 Max Plus",
+      "asin": "B0FQV9Q9J2",
+      "amazon_url": "https://www.amazon.com/dp/B0FQV9Q9J2/?tag=maxmoneysix-20",
+      "points": ["Top pick for the strongest recent creator evidence on YouTube: most views in the last 90 days, then most videos.", "The guide reports 46 videos and 6.6M views in 90 days for this model."],
+      "x_points": ["top pick on recent creator evidence", "46 videos and 6.6M views in 90 days"],
+      "hook": "Need backup power for an outage?",
+      "guide_note": "Prices change hourly, so each card links to the live listing instead of quoting one."
+    },
+    {
+      "id": "robot-vacuums-smart-home",
+      "category": "Robot Vacuums & Smart Home",
+      "guide_url": "https://the-gear-verdict-12l1m3.freebuff.site/robot-vacuums-smart-home/",
+      "product": "Narwal Flow 2",
+      "asin": "B0GSTTK19C",
+      "amazon_url": "https://www.amazon.com/dp/B0GSTTK19C/?tag=maxmoneysix-20",
+      "points": ["Top pick on recent YouTube creator evidence: most views in the last 90 days, then most videos.", "The guide reports 48 videos and 5.0M views in 90 days for this model.", "The pet-hair guide says it fits hard floors where mopping matters as much as hair pickup."],
+      "x_points": ["top pick on recent creator evidence", "48 videos and 5.0M views in 90 days"],
+      "hook": "Mopping matters as much as hair pickup?",
+      "guide_note": "Read the mop and dock routine, and check what its supplies cost to keep buying."
+    },
+    {
+      "id": "home-backup-generators",
+      "category": "Home Backup Generators",
+      "guide_url": "https://the-gear-verdict-12l1m3.freebuff.site/home-backup-generators/",
+      "product": "Duromax XP13000EH",
+      "asin": "B07G7GGFV6",
+      "amazon_url": "https://www.amazon.com/dp/B07G7GGFV6/?tag=maxmoneysix-20",
+      "points": ["Top pick on recent YouTube creator evidence: most views in the last 90 days, then most videos.", "The guide reports 39 videos and 12k views in 90 days for this model.", "The backup-generator buying guide places the Duromax XP13000EH in a whole-house plan."],
+      "x_points": ["top pick on recent creator evidence", "39 videos and 12k views in 90 days"],
+      "hook": "Planning backup power for your home?",
+      "guide_note": "Every fuel generator makes carbon monoxide. It runs outside, away from windows, doors and vents, never in a garage or an attached porch."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-24",
+  "method": "Offline test fixture shaped like picks/YYYY-MM-DD.json",
+  "product_count": 2,
+  "products": [
+    {"asin": "B00CH9QWOU", "title": "Breville Barista Express Espresso Machine", "rank": 4, "source": "best_sellers", "category": "Home & Kitchen", "category_key": "home_kitchen", "category_url": "https://www.amazon.com/Best-Sellers-Home-Kitchen/zgbs/home-garden/", "price_usd": 699.95, "rating": 4.6, "review_count": 25000, "sales_rank_gain_24h_pct": null, "amazon_url": "https://www.amazon.com/dp/B00CH9QWOU/?tag=maxmoneysix-20", "performance": {"clicks": null, "orders": null, "revenue_usd": null, "epc_usd": null, "source": null}, "score": 82.0, "commission_rate_pct": 4.5, "commission_rate_label": "Kitchen 4.5%", "expected_commission_usd": 31.5, "reasons": ["Best Sellers rank #4 in Home & Kitchen right now", "4.6 stars from 25,000 ratings", "Price $699.95 at 4.5% Associates rate gives about $31.50 per sale"], "signals": {}},
+    {"asin": "B0TEST0001", "title": "Sample Test Gadget Pro - 10-inch Display | Fast Charging", "rank": 2, "source": "best_sellers", "category": "Electronics", "category_key": "electronics", "category_url": "https://www.amazon.com/Best-Sellers-Electronics/zgbs/electronics/", "price_usd": 129.99, "rating": 4.6, "review_count": 12345, "sales_rank_gain_24h_pct": null, "amazon_url": "https://www.amazon.com/dp/B0TEST0001/?tag=maxmoneysix-20", "performance": {"clicks": null, "orders": null, "revenue_usd": null, "epc_usd": null, "source": null}, "score": 88.5, "commission_rate_pct": 4.0, "commission_rate_label": "Electronics default", "expected_commission_usd": 5.2, "reasons": ["Best Sellers rank #2 in Electronics right now", "4.6 stars from 12,345 ratings", "Price $129.99 at 4% Associates rate gives about $5.20 per sale"], "signals": {}}
+  ]
+}

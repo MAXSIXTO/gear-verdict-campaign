@@ -1,0 +1,27 @@
+{
+  "checked_date": "2026-12-24",
+  "source": "Amazon Associates US Standard Commission Income Rates: https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ",
+  "source_note": "Rates below are the published US Associates standard fixed rates, read from Amazon's help page and public copies of that table on 2026-12-24. Mapping an Amazon Best Sellers department to an Associates product category is an estimate. Edit this file to change a rate, a keyword override or a penalty.",
+  "category_rates": {
+    "electronics": {"rate_pct": 4.0, "label": "Electronics default (All Other Categories 4%; headphones 3%, TVs 2%, PC 2.5%)", "estimate": true},
+    "home_kitchen": {"rate_pct": 3.0, "label": "Home 3%; Kitchen 4.5% (keyword override applies to kitchen appliances)", "estimate": true},
+    "tools_home_improvement": {"rate_pct": 3.0, "label": "Tools, Home Improvement and Lawn & Garden 3%", "estimate": true},
+    "appliances": {"rate_pct": 3.0, "label": "Appliances mapped to Home / Home Improvement 3% (kitchen appliances override to 4.5%)", "estimate": true},
+    "pet_supplies": {"rate_pct": 3.0, "label": "Pet Products 3% (pet prescription medications 0%)", "estimate": true},
+    "sports_outdoors": {"rate_pct": 3.0, "label": "Sports and Outdoors 3%", "estimate": true},
+    "health_household": {"rate_pct": 1.0, "label": "Health & Personal Care 1% (household goods may fall under All Other 4%)", "estimate": true},
+    "cell_phones_accessories": {"rate_pct": 4.0, "label": "Cell phones and accessories mapped to All Other Categories 4%", "estimate": true},
+    "computers_accessories": {"rate_pct": 2.5, "label": "PC and PC Components 2.5%", "estimate": true}
+  },
+  "keyword_overrides": [
+    {"match": ["amazon fire tv", "fire tv", "echo ", "kindle", "blink", "ring "], "rate_pct": 4.0, "label": "Amazon devices 4%"},
+    {"match": ["headphone", "headphones", "earbud", "earbuds", "airpods", "headset"], "rate_pct": 3.0, "label": "Headphones 3%"},
+    {"match": ["television", "smart tv", "oled tv", "qled tv"], "rate_pct": 2.0, "label": "Televisions 2%"},
+    {"match": ["laptop", "desktop", "monitor", "ssd", "hard drive", "router", "pc component", "graphics card"], "rate_pct": 2.5, "label": "PC and PC Components 2.5%"},
+    {"match": ["espresso", "coffee maker", "coffee machine", "air fryer", "stand mixer", "blender", "toaster", "kettle", "cookware", "kitchen"], "rate_pct": 4.5, "label": "Kitchen 4.5%"},
+    {"match": ["video game", "game console", "playstation", "xbox"], "rate_pct": 2.0, "label": "Video games and consoles 1% to 2% (estimate uses 2%)"}
+  ],
+  "strong_brands": ["Amazon", "Apple", "Samsung", "Google", "Sony", "Bose", "JBL", "Beats", "Anker", "Soundcore", "Roku", "Blink", "Ring", "Echo", "Kindle", "Fire TV", "Dyson", "Ninja", "Shark", "Keurig", "Instant Pot", "iRobot", "Roborock", "Dreame", "Eufy", "Ecovacs", "Narwal", "LG", "HP", "Dell", "Lenovo", "Logitech", "Razer", "Corsair", "Garmin", "Fitbit", "GoPro", "Nintendo", "PlayStation", "Xbox", "Microsoft", "Stanley", "Yeti", "Hydro Flask", "TheraGun"],
+  "penalties": {"price_under_15": 12.0, "missing_price": 20.0, "strong_brand": 8.0},
+  "weights": {"demand": 0.40, "review_confidence": 0.20, "expected_commission": 0.40}
+}
