@@ -30,7 +30,11 @@ Endpoints:
 - `GET /latest.md` and `GET /latest.json` - latest queue files
 - `GET /dates` - list of available queue dates
 - `GET /queue/YYYY-MM-DD.md` or `.json` - one day's queue
+- `GET /status` - last `/run` result
 - `GET` or `POST /run` - scan live Amazon demand and build today's queue (`?date=YYYY-MM-DD` is optional)
+
+If Amazon blocks the scan, `/run` returns HTTP 500 with a clear error. The page
+shows a red error banner and keeps serving the last good queue.
 
 ## Run the generator by hand
 
